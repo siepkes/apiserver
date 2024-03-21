@@ -1,5 +1,5 @@
-//go:build !windows
-// +build !windows
+//go:build !windows && !illumos
+// +build !windows,!illumos
 
 /*
 Copyright 2020 The Kubernetes Authors.
